@@ -111,6 +111,4 @@ def distance_3d(
     Output:
         float: 3D Euclidean distance in metres.
     """
-    return math.sqrt(
-        (p2[0] - p1[0]) ** 2 + (p2[1] - p1[1]) ** 2 + (p2[2] - p1[2]) ** 2
-    )
+    return math.sqrt((p2[0] - p1[0]) ** 2 + (p2[1] - p1[1]) ** 2 + (p2[2] - p1[2]) ** 2)
