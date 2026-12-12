@@ -33,6 +33,7 @@ setup(
             "check_lap = drone.flight_checks.check_lap:main",
             # Basic movement (issue #27)
             "check_movement = drone.flight_checks.check_movement:main",
+            "check_global_planner = drone.flight_checks.check_global_planner:main",
         ],
     },
 )
